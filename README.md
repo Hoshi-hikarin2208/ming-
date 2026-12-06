@@ -2,10 +2,14 @@
 
 > A little world of comfort, one purr at a time.
 
-![HTML5: Standalone](assets/badges/html5.svg)
-![JavaScript: Vanilla](assets/badges/javascript.svg)
-![License: MIT](assets/badges/license.svg)
-![Offline: Ready](assets/badges/offline.svg)
+![HTML5](https://img.shields.io/badge/HTML5-F4B5A7?style=for-the-badge&logo=html5&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-B9D8F5?style=for-the-badge&logo=css&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F8E1A1?style=for-the-badge&logo=javascript&logoColor=black)
+![ASCII Art](https://img.shields.io/badge/ASCII_ART-D9C4F2?style=for-the-badge)
+![MIT License](https://img.shields.io/badge/LICENSE-MIT-F5BBD5?style=for-the-badge)
+![Offline Ready](https://img.shields.io/badge/OFFLINE-READY-BDE4CD?style=for-the-badge)
+![Responsive](https://img.shields.io/badge/RESPONSIVE-C6DDF5?style=for-the-badge)
+![Made with Love](https://img.shields.io/badge/MADE_WITH_LOVE-F6C7DC?style=for-the-badge)
 
 Little Purr World is a cozy, interactive virtual kitten experience built with procedural colored ASCII/Unicode artwork, gentle animations, original synthesized music, and encouraging messages. Explore dreamy worlds, dress up your kitten, or simply leave it running as a relaxing desktop companion.
 
